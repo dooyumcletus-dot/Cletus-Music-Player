@@ -1,0 +1,6 @@
+{
+  "name": "Cletus Music Player",
+  "description": "Offline native Android music player with Media3 ExoPlayer, background playback, custom playlists, Room library stats, and a built-in audio equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
